@@ -1,0 +1,12 @@
+2	Buttons (S0)
+3	Buttons (S1)
+4	Buttons (S2)
+5	Buttons (Data)
+6	LEDs
+7	LEDs
+8	LEDs
+9	ENCODER
+10	ENCODER
+11
+12
+13

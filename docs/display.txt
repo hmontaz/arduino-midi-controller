@@ -1,0 +1,41 @@
+Play Mode:
+┌────────────────┐
+│[   Bank Name  ]│
+│AA.B CCC DDD EEE│
+└────────────────┘
+
+Edit Mode:
+┌────────────────┐
+│[   Bank Name  ]│
+│  FF CCC DDD EEE│
+└────────────────┘
+
+A:Bank
+B:Preset
+C:MSB
+D:LCB
+E:PC
+F:Channel
+
+Setting Mode:
+┌────────────────┐
+│>Thru__□ Opt 1_□│
+│ Opt 2_□>Opt 3_□│
+└────────────────┘
+
+Settings:
+Listen Channel
+Send Reset On Start
+Remember Last Preset
+Learn In Edit Mode
+
+
+Copy Mode:
+┌────────────────┐
+│ Src      Dst   │
+│ S:AA [↔] S:AA  │
+└────────────────┘
+COPY[→]
+SWAP[↔]
+
+
